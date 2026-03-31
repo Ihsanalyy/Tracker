@@ -1,0 +1,148 @@
+import { Habit, Transaction, Project, WealthBucket } from './types';
+
+export const HABITS: Habit[] = [
+  {
+    id: '1',
+    title: 'Gym',
+    subtitle: 'Morning Strength',
+    streak: 12,
+    completed: true,
+    icon: 'fitness_center',
+    color: 'text-primary',
+  },
+  {
+    id: '2',
+    title: 'Deep Work',
+    subtitle: '4hr Uninterrupted',
+    streak: 28,
+    completed: true,
+    icon: 'psychology',
+    color: 'text-secondary',
+  },
+  {
+    id: '3',
+    title: 'Learning',
+    subtitle: 'Spanish & Logic',
+    streak: 5,
+    completed: true,
+    icon: 'menu_book',
+    color: 'text-tertiary',
+  },
+  {
+    id: '4',
+    title: 'Water',
+    subtitle: '3.5 Liters Goal',
+    streak: 45,
+    completed: true,
+    icon: 'water_drop',
+    color: 'text-blue-400',
+  },
+];
+
+export const TRANSACTIONS: Transaction[] = [
+  {
+    id: '1',
+    title: 'Petrol Station',
+    category: 'Transport',
+    amount: -54.0,
+    date: 'Today, 2:15 PM',
+    type: 'deducted',
+    icon: 'local_gas_station',
+  },
+  {
+    id: '2',
+    title: 'Tea Shop',
+    category: 'Lifestyle',
+    amount: -12.5,
+    date: 'Today, 10:30 AM',
+    type: 'deducted',
+    icon: 'coffee',
+  },
+  {
+    id: '3',
+    title: 'Client: Apex Studio',
+    category: 'Freelance',
+    amount: 1200.0,
+    date: 'Yesterday',
+    type: 'received',
+    icon: 'payments',
+  },
+  {
+    id: '4',
+    title: 'Amazon Marketplace',
+    category: 'Shopping',
+    amount: -89.99,
+    date: '2 days ago',
+    type: 'deducted',
+    icon: 'shopping_bag',
+  },
+];
+
+export const PROJECTS: Project[] = [
+  {
+    id: '1',
+    title: 'Lumina Rebrand',
+    client: 'Lumina Tech Solutions',
+    amount: 12400.0,
+    dueDate: 'Oct 24, 2023',
+    status: 'paid',
+    icon: 'check_circle',
+  },
+  {
+    id: '2',
+    title: 'Ethereal App UI',
+    client: 'Ethereal Labs',
+    amount: 6250.0,
+    dueDate: 'Nov 02, 2023',
+    status: 'sent',
+    icon: 'forward_to_inbox',
+  },
+  {
+    id: '3',
+    title: 'Nexus Dashboard',
+    client: 'Nexus AI',
+    amount: 3200.0,
+    dueDate: 'Nov 15, 2023',
+    status: 'pending',
+    icon: 'pending_actions',
+  },
+  {
+    id: '4',
+    title: 'Solaris Icons',
+    client: 'Solaris Systems',
+    amount: 3000.0,
+    dueDate: 'Oct 30, 2023',
+    status: 'sent',
+    icon: 'forward_to_inbox',
+  },
+];
+
+export const WEALTH_BUCKETS: WealthBucket[] = [
+  {
+    id: '1',
+    title: 'Trading',
+    subtitle: 'Capital Allocation',
+    amount: 12400,
+    targetPercent: 82,
+    icon: 'query_stats',
+    color: 'primary',
+  },
+  {
+    id: '2',
+    title: 'Online Business',
+    subtitle: 'Growth & Ops',
+    amount: 22100,
+    targetPercent: 45,
+    icon: 'storefront',
+    color: 'secondary',
+  },
+  {
+    id: '3',
+    title: 'Stability Buffer',
+    subtitle: 'Emergency Fund',
+    amount: 8350,
+    targetPercent: 100,
+    icon: 'shield',
+    color: 'primary-fixed',
+  },
+];

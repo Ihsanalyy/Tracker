@@ -1,0 +1,7 @@
+{
+  "name": "Ihsan",
+  "description": "A personal sanctuary for productivity, finance, and habit tracking.",
+  "requestFramePermissions": [
+    "notifications"
+  ]
+}
